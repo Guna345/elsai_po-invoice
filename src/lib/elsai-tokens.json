@@ -1,0 +1,126 @@
+{
+  "Form Tokens/Mode 1": {
+    "input": {
+      "background": { "$value": "#1a1a26", "$type": "color",
+        "disabled": { "$value": "#1a1a26", "$type": "color" }
+      },
+      "label":       { "$value": "#1a1a26", "$type": "color" },
+      "border": {
+        "default":  { "$value": "#e5e5eb", "$type": "color" },
+        "focus":    { "$value": "#262a33", "$type": "color" },
+        "error":    { "$value": "#e53333", "$type": "color" },
+        "disabled": { "$value": "#e5e5eb", "$type": "color" }
+      },
+      "placeholder": { "$value": "#1a1a26", "$type": "color" },
+      "text":        { "$value": "#1a1a26", "$type": "color" }
+    }
+  },
+  "Primitives/Mode 1": {
+    "primary": {
+      "main": { "$value": "#5c3fee", "$type": "color" },
+      "text": { "$value": "#262a33", "$type": "color" }
+    },
+    "secondary": {
+      "$value": "#262a33", "$type": "color",
+      "text": { "$value": "#757c8d", "$type": "color" }
+    },
+    "background": {
+      "1": { "$value": "#f4f2ff", "$type": "color" },
+      "2": { "$value": "#f9f9ff", "$type": "color" }
+    },
+    "textfield": {
+      "background": { "$value": "#f7f5ff", "$type": "color" }
+    },
+    "line": {
+      "1": { "$value": "#e3e5e8", "$type": "color" },
+      "2": { "$value": "#eeeeec", "$type": "color" }
+    },
+    "status": {
+      "error":   { "$value": "#e03b3b", "$type": "color" },
+      "success": { "$value": "#15b001", "$type": "color" }
+    },
+    "accent": {
+      "blue": { "$value": "#2754f5", "$type": "color" }
+    }
+  },
+  "Elsai / Spacing/Mode 1": {
+    "Spacing": {
+      "2px":  { "$value": 2,  "$type": "number" },
+      "4px":  { "$value": 4,  "$type": "number" },
+      "8px":  { "$value": 8,  "$type": "number" },
+      "12px": { "$value": 12, "$type": "number" },
+      "16px": { "$value": 16, "$type": "number" },
+      "20px": { "$value": 20, "$type": "number" },
+      "24px": { "$value": 24, "$type": "number" },
+      "32px": { "$value": 32, "$type": "number" },
+      "40px": { "$value": 40, "$type": "number" },
+      "48px": { "$value": 48, "$type": "number" },
+      "64px": { "$value": 64, "$type": "number" },
+      "80px": { "$value": 80, "$type": "number" },
+      "96px": { "$value": 96, "$type": "number" }
+    }
+  },
+  "Elsai / Corners/Mode 1": {
+    "Corner": {
+      "4px":  { "$value": 4,  "$type": "number" },
+      "8px":  { "$value": 8,  "$type": "number" },
+      "24px": { "$value": 24, "$type": "number" }
+    }
+  },
+  "Spacing/Mode 1": {
+    "space": {
+      "2":  { "$value": 2,  "$type": "number" },
+      "4":  { "$value": 4,  "$type": "number" },
+      "8":  { "$value": 8,  "$type": "number" },
+      "12": { "$value": 12, "$type": "number" },
+      "16": { "$value": 16, "$type": "number" },
+      "20": { "$value": 20, "$type": "number" },
+      "24": { "$value": 24, "$type": "number" },
+      "32": { "$value": 32, "$type": "number" },
+      "40": { "$value": 40, "$type": "number" },
+      "48": { "$value": 48, "$type": "number" },
+      "64": { "$value": 64, "$type": "number" },
+      "80": { "$value": 80, "$type": "number" },
+      "96": { "$value": 96, "$type": "number" }
+    }
+  },
+  "Radius/Mode 1": {
+    "radius": {
+      "sm": { "$value": 4,  "$type": "number" },
+      "md": { "$value": 8,  "$type": "number" },
+      "lg": { "$value": 24, "$type": "number" }
+    }
+  },
+  "Elsai / Colors/Mode 1": {
+    "Primary":   { "$value": "#5c3fee", "$type": "color" },
+    "Secondary": { "$value": "#262a33", "$type": "color" },
+    "Error":     { "$value": "#e03b3b", "$type": "color" },
+    "Success":   { "$value": "#15b001", "$type": "color" }
+  },
+  "Elsai / Typography/Mode 1": {
+    "Size": {
+      "Space": {
+        "Grotesk": {
+          "Bold":     { "$value": 40, "$type": "number" },
+          "SemiBold": { "$value": 18, "$type": "number" },
+          "Regular":  { "$value": 16, "$type": "number" }
+        },
+        "Mono": {
+          "Regular": { "$value": 14, "$type": "number" }
+        }
+      }
+    }
+  },
+  "$metadata": {
+    "tokenSetOrder": [
+      "Form Tokens/Mode 1",
+      "Primitives/Mode 1",
+      "Elsai / Spacing/Mode 1",
+      "Elsai / Corners/Mode 1",
+      "Spacing/Mode 1",
+      "Radius/Mode 1",
+      "Elsai / Colors/Mode 1",
+      "Elsai / Typography/Mode 1"
+    ]
+  }
+}

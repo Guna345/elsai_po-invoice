@@ -1,0 +1,75 @@
+/* =============================================================
+   Elsai Design System — CSS Custom Properties
+   Auto-generated from elsai tokens.json
+   ============================================================= */
+
+:root {
+  /* ── Colors ── */
+  --color-primary:          #5c3fee;
+  --color-secondary:        #262a33;
+  --color-secondary-text:   #757c8d;
+  --color-primary-text:     #262a33;
+
+  --color-background-1:     #f4f2ff;
+  --color-background-2:     #f9f9ff;
+  --color-textfield-bg:     #f7f5ff;
+
+  --color-line-1:           #e3e5e8;
+  --color-line-2:           #eeeeec;
+
+  --color-error:            #e03b3b;
+  --color-success:          #15b001;
+  --color-accent-blue:      #2754f5;
+
+  /* Numeric scale */
+  --color-40:               #f5f5f5;
+  --color-50:               #5c3fee;
+  --color-60:               #5c3fee;
+  --color-70:               #5c3fee;
+  --color-80:               #f5f5f5;
+  --color-90:               #5c3fee;
+  --color-100:              #262a33;
+
+  /* ── Form ── */
+  --form-input-bg:          #1a1a26;
+  --form-input-label:       #1a1a26;
+  --form-input-placeholder: #1a1a26;
+  --form-input-text:        #1a1a26;
+  --form-input-border:      #e5e5eb;
+  --form-input-border-focus:#262a33;
+  --form-input-border-error:#e53333;
+  --form-input-border-disabled: #e5e5eb;
+
+  /* ── Spacing ── */
+  --space-1:  2px;
+  --space-2:  4px;
+  --space-3:  8px;
+  --space-4:  12px;
+  --space-5:  16px;
+  --space-6:  20px;
+  --space-7:  24px;
+  --space-8:  32px;
+  --space-9:  40px;
+  --space-10: 48px;
+  --space-11: 64px;
+  --space-12: 80px;
+  --space-13: 96px;
+
+  /* ── Border Radius ── */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 24px;
+
+  /* ── Typography ── */
+  --font-family-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-family-mono: "Space Mono", "Fira Code", monospace;
+
+  --font-size-display: 40px;
+  --font-size-heading: 18px;
+  --font-size-body:    16px;
+  --font-size-caption: 14px;
+
+  --font-weight-bold:      700;
+  --font-weight-semibold:  600;
+  --font-weight-regular:   400;
+}
